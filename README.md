@@ -2,7 +2,17 @@
 
 Interactive history site for a Chinese final project. Plain HTML/CSS/JS, so there's no build step.
 
-## Run it
+**Live site:** https://agentcheddar.github.io/ChineseFinal/
+
+## Publish on GitHub Pages
+
+1. On GitHub, open the repo → **Settings** → **Pages**.
+2. Under **Build and deployment**, set **Source** to *Deploy from a branch*, branch **main**, folder **/ (root)**, and click **Save**.
+3. After a minute or two the site is live at the URL above. Every push to `main` redeploys it.
+
+The empty `.nojekyll` file tells Pages to serve the files as-is instead of running them through Jekyll.
+
+## Run it locally
 
 ```bash
 python3 -m http.server 8000
