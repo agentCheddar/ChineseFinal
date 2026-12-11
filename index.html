@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大清 · The Qing Dynasty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="nav-brand">大清</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="#origins">起源 <span>Origins</span></a></li>
+      <li><a href="#timeline">时间线 <span>Timeline</span></a></li>
+      <li><a href="#kangxi">康熙 <span>Kangxi</span></a></li>
+      <li><a href="#compare">比较 <span>Compare</span></a></li>
+      <li><a href="#taiping">太平天国 <span>Taiping</span></a></li>
+      <li><a href="#foreign">外交 <span>Foreign</span></a></li>
+      <li><a href="#collapse">灭亡 <span>Collapse</span></a></li>
+      <li><a href="#culture">文化 <span>Culture</span></a></li>
+    </ul>
+    <div class="nav-progress" aria-hidden="true"><div class="nav-progress-bar"></div></div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero-seal" aria-hidden="true">清</div>
+    <p class="hero-kicker">中文期末项目 · Chinese Final Project</p>
+    <h1 class="hero-title">大清帝国</h1>
+    <p class="hero-sub">The Qing Dynasty · 1644 – 1912</p>
+    <p class="hero-lede">
+      [Placeholder] 一句话介绍清朝。One-sentence hook introducing the last imperial dynasty of China
+      and why it matters.
+    </p>
+    <a href="#origins" class="hero-cta">开始 · Begin ↓</a>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. ORIGINS ============ -->
+    <section class="section" id="origins">
+      <div class="section-head reveal">
+        <span class="section-num">一</span>
+        <h2>起源 <small>Origins</small></h2>
+      </div>
+
+      <div class="split reveal">
+        <div class="split-text">
+          <p class="lead">
+            [Placeholder] 满族人来自中国东北。Introduce the Manchu people, their homeland in the
+            northeast, and the Jurchen tribes they came from.
+          </p>
+          <p>
+            [Placeholder] Describe Nurhaci (努尔哈赤) uniting the Jurchen tribes, creating the
+            Eight Banners (八旗) system, and founding the Later Jin (后金) in 1616.
+          </p>
+          <p>
+            [Placeholder] Explain how Hong Taiji (皇太极) renamed the state "Qing" (清) in 1636,
+            and how the Ming collapse let the Qing enter Beijing in 1644.
+          </p>
+        </div>
+        <figure class="media">
+          <div class="ph" data-label="Map of Manchuria / Later Jin territory"></div>
+          <figcaption>[Caption] 地图 · Map placeholder</figcaption>
+        </figure>
+      </div>
+
+      <div class="fact-row reveal">
+        <div class="fact"><b>1616</b><span>后金建立<br>Later Jin founded</span></div>
+        <div class="fact"><b>1636</b><span>改国号为"清"<br>Renamed "Qing"</span></div>
+        <div class="fact"><b>1644</b><span>入关 · 定都北京<br>Enter Beijing</span></div>
+        <div class="fact"><b>八旗</b><span>Eight Banners<br>[Placeholder note]</span></div>
+      </div>
+    </section>
+
+    <!-- ============ 2. SCROLLY TIMELINE ============ -->
+    <section class="section section-dark" id="timeline">
+      <div class="section-head reveal">
+        <span class="section-num">二</span>
+        <h2>时间线 <small>Timeline</small></h2>
+        <p class="section-intro">往下滑动 · Scroll to travel through 268 years of Qing history.</p>
+      </div>
+
+      <div class="tl-filters" role="group" aria-label="Filter timeline">
+        <button class="tl-filter is-active" data-filter="all">全部 All</button>
+        <button class="tl-filter" data-filter="leader">皇帝 Leaders</button>
+        <button class="tl-filter" data-filter="event">事件 Events</button>
+      </div>
+
+      <div class="scrolly">
+        <!-- Sticky visual panel: updated by script.js as steps scroll into view -->
+        <div class="scrolly-sticky">
+          <div class="tl-card">
+            <div class="tl-type" id="tl-type">皇帝 · Leader</div>
+            <div class="tl-year" id="tl-year">1644</div>
+            <div class="tl-name" id="tl-name">顺治</div>
+            <div class="ph ph-dark tl-img" id="tl-img" data-label="Portrait placeholder"></div>
+            <div class="tl-bar" aria-hidden="true">
+              <div class="tl-bar-fill" id="tl-bar-fill"></div>
+              <span class="tl-bar-start">1616</span>
+              <span class="tl-bar-end">1912</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scrolling steps. data-type = leader | event -->
+        <div class="scrolly-steps">
+          <article class="step" data-type="leader" data-year="1616" data-name="努尔哈赤" data-img="Portrait: Nurhaci">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>努尔哈赤 Nurhaci <em>1616 – 1626</em></h3>
+            <p>[Placeholder] Founder of the Later Jin; created the Eight Banners.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1626" data-name="皇太极" data-img="Portrait: Hong Taiji">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>皇太极 Hong Taiji <em>1626 – 1643</em></h3>
+            <p>[Placeholder] Renamed the state Qing in 1636 and the people "Manchu" (满洲).</p>
+          </article>
+          <article class="step" data-type="event" data-year="1644" data-name="入关" data-img="Painting: Qing armies enter Beijing">
+            <span class="step-tag">事件 Event</span>
+            <h3>清军入关 Qing Enter Beijing <em>1644</em></h3>
+            <p>[Placeholder] Li Zicheng takes Beijing, the Chongzhen Emperor dies, Wu Sangui opens Shanhai Pass.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1644" data-name="顺治" data-img="Portrait: Shunzhi Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>顺治 Shunzhi <em>1644 – 1661</em></h3>
+            <p>[Placeholder] First Qing emperor to rule from Beijing.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1661" data-name="康熙" data-img="Portrait: Kangxi Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>康熙 Kangxi <em>1661 – 1722</em></h3>
+            <p>[Placeholder] Longest reign in Chinese history. <a href="#kangxi">See special section →</a></p>
+          </article>
+          <article class="step" data-type="event" data-year="1673" data-name="三藩之乱" data-img="Map: Revolt of the Three Feudatories">
+            <span class="step-tag">事件 Event</span>
+            <h3>三藩之乱 Revolt of the Three Feudatories <em>1673 – 1681</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1689" data-name="尼布楚条约" data-img="Document: Treaty of Nerchinsk">
+            <span class="step-tag">事件 Event</span>
+            <h3>尼布楚条约 Treaty of Nerchinsk <em>1689</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1722" data-name="雍正" data-img="Portrait: Yongzheng Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>雍正 Yongzheng <em>1722 – 1735</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1735" data-name="乾隆" data-img="Portrait: Qianlong Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>乾隆 Qianlong <em>1735 – 1796</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1793" data-name="马戛尔尼使团" data-img="Painting: Macartney Embassy">
+            <span class="step-tag">事件 Event</span>
+            <h3>马戛尔尼使团 Macartney Embassy <em>1793</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1796" data-name="嘉庆" data-img="Portrait: Jiaqing Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>嘉庆 Jiaqing <em>1796 – 1820</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1820" data-name="道光" data-img="Portrait: Daoguang Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>道光 Daoguang <em>1820 – 1850</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1839" data-name="鸦片战争" data-img="Painting: First Opium War">
+            <span class="step-tag">事件 Event</span>
+            <h3>第一次鸦片战争 First Opium War <em>1839 – 1842</em></h3>
+            <p>[Placeholder] Short description. <a href="#foreign">See Foreign Relations →</a></p>
+          </article>
+          <article class="step" data-type="leader" data-year="1850" data-name="咸丰" data-img="Portrait: Xianfeng Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>咸丰 Xianfeng <em>1850 – 1861</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1850" data-name="太平天国" data-img="Image: Taiping Heavenly Kingdom">
+            <span class="step-tag">事件 Event</span>
+            <h3>太平天国运动 Taiping Rebellion <em>1850 – 1864</em></h3>
+            <p>[Placeholder] Short description. <a href="#taiping">See Taiping section →</a></p>
+          </article>
+          <article class="step" data-type="leader" data-year="1861" data-name="同治 · 慈禧" data-img="Portrait: Tongzhi / Empress Dowager Cixi">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>同治 Tongzhi <em>1861 – 1875</em></h3>
+            <p>[Placeholder] Rise of Empress Dowager Cixi (慈禧太后); Self-Strengthening Movement (洋务运动).</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1875" data-name="光绪" data-img="Portrait: Guangxu Emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>光绪 Guangxu <em>1875 – 1908</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1894" data-name="甲午战争" data-img="Painting: First Sino-Japanese War">
+            <span class="step-tag">事件 Event</span>
+            <h3>甲午战争 First Sino-Japanese War <em>1894 – 1895</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1898" data-name="戊戌变法" data-img="Photo: Hundred Days' Reform">
+            <span class="step-tag">事件 Event</span>
+            <h3>戊戌变法 Hundred Days' Reform <em>1898</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1900" data-name="义和团运动" data-img="Photo: Boxer Rebellion">
+            <span class="step-tag">事件 Event</span>
+            <h3>义和团运动 Boxer Rebellion <em>1899 – 1901</em></h3>
+            <p>[Placeholder] Short description.</p>
+          </article>
+          <article class="step" data-type="leader" data-year="1908" data-name="宣统 · 溥仪" data-img="Photo: Puyi, the last emperor">
+            <span class="step-tag">皇帝 Leader</span>
+            <h3>宣统 Xuantong (溥仪 Puyi) <em>1908 – 1912</em></h3>
+            <p>[Placeholder] The last emperor of China.</p>
+          </article>
+          <article class="step" data-type="event" data-year="1911" data-name="辛亥革命" data-img="Photo: Xinhai Revolution">
+            <span class="step-tag">事件 Event</span>
+            <h3>辛亥革命 Xinhai Revolution <em>1911 – 1912</em></h3>
+            <p>[Placeholder] Short description. <a href="#collapse">See Collapse section →</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. KANGXI ============ -->
+    <section class="section section-imperial" id="kangxi">
+      <div class="section-head reveal">
+        <span class="section-num">三</span>
+        <h2>康熙皇帝 <small>The Kangxi Emperor</small></h2>
+      </div>
+
+      <div class="kangxi-hero reveal">
+        <figure class="media kangxi-portrait">
+          <div class="ph ph-gold" data-label="Portrait of the Kangxi Emperor"></div>
+          <figcaption>[Caption] 康熙皇帝像</figcaption>
+        </figure>
+        <div class="kangxi-intro">
+          <blockquote>
+            "[Placeholder quote from or about Kangxi]"
+            <cite>— 出处 Source</cite>
+          </blockquote>
+          <div class="stat-grid">
+            <div class="stat"><b data-count="61">0</b><span>年在位<br>years on the throne</span></div>
+            <div class="stat"><b data-count="7">0</b><span>岁登基<br>age at accession</span></div>
+            <div class="stat"><b data-count="47035">0</b><span>字 · 康熙字典<br>characters in his dictionary</span></div>
+          </div>
+          <p>[Placeholder] Why Kangxi deserves his own section — a short overview paragraph.</p>
+        </div>
+      </div>
+
+      <div class="tabs reveal">
+        <div class="tab-list" role="tablist">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="k1">早年 Early Life</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="k2">军事 Military</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="k3">文化 Scholarship</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="k4">外交 Diplomacy</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="k5">遗产 Legacy</button>
+        </div>
+        <div class="tab-panel is-active" id="k1" role="tabpanel">
+          <h3>早年 Early Life</h3>
+          <p>[Placeholder] Became emperor at age 7; regents including Oboi (鳌拜); took personal control.</p>
+        </div>
+        <div class="tab-panel" id="k2" role="tabpanel">
+          <h3>军事 Military</h3>
+          <p>[Placeholder] Revolt of the Three Feudatories, taking Taiwan (1683), campaigns against the Dzungars.</p>
+        </div>
+        <div class="tab-panel" id="k3" role="tabpanel">
+          <h3>文化 Scholarship</h3>
+          <p>[Placeholder] 康熙字典 Kangxi Dictionary, interest in Western science and Jesuit scholars.</p>
+        </div>
+        <div class="tab-panel" id="k4" role="tabpanel">
+          <h3>外交 Diplomacy</h3>
+          <p>[Placeholder] Treaty of Nerchinsk with Russia (1689).</p>
+        </div>
+        <div class="tab-panel" id="k5" role="tabpanel">
+          <h3>遗产 Legacy</h3>
+          <p>[Placeholder] Start of the "High Qing" / 康乾盛世 prosperous age.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. COMPARISON ============ -->
+    <section class="section" id="compare">
+      <div class="section-head reveal">
+        <span class="section-num">四</span>
+        <h2>与其他朝代的区别 <small>Differences with Other Dynasties</small></h2>
+        <p class="section-intro">选择一个朝代来比较 · Pick a dynasty to compare with the Qing.</p>
+      </div>
+
+      <div class="compare-picker reveal" role="group" aria-label="Choose dynasty">
+        <button class="pick is-active" data-dyn="ming">明 Ming</button>
+        <button class="pick" data-dyn="yuan">元 Yuan</button>
+        <button class="pick" data-dyn="tang">唐 Tang</button>
+        <button class="pick" data-dyn="han">汉 Han</button>
+      </div>
+
+      <div class="compare-table reveal">
+        <div class="ct-row ct-head">
+          <div>方面 Aspect</div>
+          <div class="ct-qing">清 Qing</div>
+          <div id="ct-other-name">明 Ming</div>
+        </div>
+        <!-- Comparison content lives in script.js (COMPARE object) so it's easy to edit -->
+        <div id="ct-body"></div>
+      </div>
+    </section>
+
+    <!-- ============ 5. TAIPING ============ -->
+    <section class="section section-dark" id="taiping">
+      <div class="section-head reveal">
+        <span class="section-num">五</span>
+        <h2>太平天国运动 <small>The Taiping Rebellion</small></h2>
+        <p class="section-intro">1850 – 1864</p>
+      </div>
+
+      <div class="split reveal">
+        <figure class="media">
+          <div class="ph ph-dark" data-label="Portrait of Hong Xiuquan (洪秀全)"></div>
+          <figcaption>[Caption] 洪秀全</figcaption>
+        </figure>
+        <div class="split-text">
+          <p class="lead">[Placeholder] Who was Hong Xiuquan and what did he believe?</p>
+          <p>[Placeholder] Causes: poverty, famine, anti-Manchu feeling, foreign influence.</p>
+          <p>[Placeholder] The Heavenly Kingdom's capital at Nanjing (天京) and its policies.</p>
+        </div>
+      </div>
+
+      <div class="big-stats reveal">
+        <div class="big-stat"><b data-count="14">0</b><span>年 · years of war</span></div>
+        <div class="big-stat"><b data-count="20" data-suffix="M+">0</b><span>死亡 · estimated deaths [verify]</span></div>
+        <div class="big-stat"><b data-count="1853">0</b><span>攻占南京 · Nanjing captured</span></div>
+      </div>
+
+      <ol class="phases reveal">
+        <li><b>1851</b><span>金田起义 Jintian Uprising</span><p>[Placeholder]</p></li>
+        <li><b>1853</b><span>定都天京 Capital at Nanjing</span><p>[Placeholder]</p></li>
+        <li><b>1856</b><span>天京事变 Tianjing Incident</span><p>[Placeholder]</p></li>
+        <li><b>1864</b><span>天京陷落 Fall of Nanjing</span><p>[Placeholder] Zeng Guofan (曾国藩) and the Xiang Army.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ 6. FOREIGN RELATIONS ============ -->
+    <section class="section" id="foreign">
+      <div class="section-head reveal">
+        <span class="section-num">六</span>
+        <h2>对外关系 <small>Foreign Relations</small></h2>
+        <p class="section-intro">点击卡片了解更多 · Click a card to learn more.</p>
+      </div>
+
+      <div class="card-grid reveal">
+        <button class="flip" aria-pressed="false">
+          <div class="flip-inner">
+            <div class="flip-front"><span class="flag">英</span><h3>英国 Britain</h3><p>Opium Wars · Hong Kong</p></div>
+            <div class="flip-back"><p>[Placeholder] Macartney Embassy, Opium Wars, Treaty of Nanjing (南京条约, 1842).</p></div>
+          </div>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <div class="flip-inner">
+            <div class="flip-front"><span class="flag">俄</span><h3>俄国 Russia</h3><p>Nerchinsk · Aigun</p></div>
+            <div class="flip-back"><p>[Placeholder] Treaty of Nerchinsk (1689), later loss of territory in the northeast.</p></div>
+          </div>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <div class="flip-inner">
+            <div class="flip-front"><span class="flag">日</span><h3>日本 Japan</h3><p>1894–95 War · Taiwan</p></div>
+            <div class="flip-back"><p>[Placeholder] First Sino-Japanese War, Treaty of Shimonoseki (马关条约, 1895).</p></div>
+          </div>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <div class="flip-inner">
+            <div class="flip-front"><span class="flag">法</span><h3>法国 France</h3><p>Summer Palace · Vietnam</p></div>
+            <div class="flip-back"><p>[Placeholder] Second Opium War, burning of the Old Summer Palace (圆明园, 1860), Sino-French War.</p></div>
+          </div>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <div class="flip-inner">
+            <div class="flip-front"><span class="flag">朝</span><h3>朝贡体系 Tributary System</h3><p>Korea · Vietnam · Ryukyu</p></div>
+            <div class="flip-back"><p>[Placeholder] How the Qing saw the world: the tributary system and the kowtow (叩头).</p></div>
+          </div>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <div class="flip-inner">
+            <div class="flip-front"><span class="flag">约</span><h3>不平等条约 Unequal Treaties</h3><p>Treaty ports · Extraterritoriality</p></div>
+            <div class="flip-back"><p>[Placeholder] What the "unequal treaties" were and how they shaped the "Century of Humiliation" (百年国耻).</p></div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ 7. COLLAPSE ============ -->
+    <section class="section section-ink" id="collapse">
+      <div class="section-head reveal">
+        <span class="section-num">七</span>
+        <h2>清朝的灭亡 <small>Collapse &amp; the End of Dynasties</small></h2>
+      </div>
+
+      <div class="causes reveal">
+        <div class="cause"><span>内</span><h3>内部问题 Internal</h3><p>[Placeholder] Corruption, rebellions, population pressure.</p></div>
+        <div class="cause"><span>外</span><h3>外国压力 Foreign</h3><p>[Placeholder] Wars, indemnities, unequal treaties.</p></div>
+        <div class="cause"><span>改</span><h3>改革失败 Failed Reform</h3><p>[Placeholder] Self-Strengthening, Hundred Days' Reform.</p></div>
+        <div class="cause"><span>革</span><h3>革命 Revolution</h3><p>[Placeholder] Sun Yat-sen (孙中山) and the Tongmenghui (同盟会).</p></div>
+      </div>
+
+      <div class="split reveal">
+        <div class="split-text">
+          <p class="lead">[Placeholder] 1911年10月10日，武昌起义。The Wuchang Uprising sparks the Xinhai Revolution.</p>
+          <p>[Placeholder] On 12 February 1912, Puyi abdicates — ending over 2,000 years of imperial rule that began with the Qin (秦) in 221 BCE.</p>
+          <p>[Placeholder] What happened to Puyi afterward.</p>
+        </div>
+        <figure class="media">
+          <div class="ph ph-dark" data-label="Photo: abdication edict / Puyi"></div>
+          <figcaption>[Caption] 退位诏书 Abdication edict</figcaption>
+        </figure>
+      </div>
+
+      <div class="endcard reveal">
+        <div class="endcard-years"><span>前221</span><i></i><span>1912</span></div>
+        <p>两千多年的帝制结束了 · The end of more than 2,000 years of imperial China.</p>
+      </div>
+    </section>
+
+    <!-- ============ 8. CULTURAL IMPACT ============ -->
+    <section class="section" id="culture">
+      <div class="section-head reveal">
+        <span class="section-num">八</span>
+        <h2>文化影响 <small>Cultural Impact</small></h2>
+      </div>
+
+      <div class="gallery reveal">
+        <article class="g-item">
+          <div class="ph" data-label="Image: qipao"></div>
+          <h3>旗袍 Qipao</h3><p>[Placeholder] From Manchu "banner" clothing to a modern icon.</p>
+        </article>
+        <article class="g-item">
+          <div class="ph" data-label="Image: queue hairstyle"></div>
+          <h3>辫子 The Queue</h3><p>[Placeholder] The required hairstyle and what it symbolized.</p>
+        </article>
+        <article class="g-item">
+          <div class="ph" data-label="Image: Peking opera"></div>
+          <h3>京剧 Peking Opera</h3><p>[Placeholder] Formed in Beijing in the late 18th century.</p>
+        </article>
+        <article class="g-item">
+          <div class="ph" data-label="Image: Dream of the Red Chamber"></div>
+          <h3>红楼梦 Dream of the Red Chamber</h3><p>[Placeholder] Cao Xueqin's (曹雪芹) great novel.</p>
+        </article>
+        <article class="g-item">
+          <div class="ph" data-label="Image: Forbidden City / Summer Palace"></div>
+          <h3>建筑 Architecture</h3><p>[Placeholder] Summer Palace, Chengde Mountain Resort.</p>
+        </article>
+        <article class="g-item">
+          <div class="ph" data-label="Image: Qing porcelain"></div>
+          <h3>瓷器 Porcelain</h3><p>[Placeholder] Famille rose and other Qing styles.</p>
+        </article>
+      </div>
+
+      <div class="closing reveal">
+        <p class="lead">[Placeholder] 结论 · Concluding thoughts: how the Qing still shapes China today (borders, language, film &amp; TV, etc.).</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>中文期末项目 · Chinese Final Project · [Your name] · [Class]</p>
+    <p class="footer-small">参考资料 Sources: [Add your bibliography here]</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
